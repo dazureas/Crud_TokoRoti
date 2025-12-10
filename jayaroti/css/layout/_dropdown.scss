@@ -1,0 +1,50 @@
+.dropdown {
+    margin-left: 62%;
+    margin-top: 10px;
+
+    label {
+        font-size: 20px;
+        font-family: $variasi;
+        color: $brownjb;
+    }
+}
+.custom-dropdown {
+    position: relative;
+    display: inline-block;
+    overflow: visible;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 100%;
+    padding: 3px 1.5px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    outline: none;
+    background-color: transparent;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    right: 2px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #555;
+    transition: transform 0.3s ease;
+}
+
+select:hover + .arrow {
+    transform: translateY(-50%) rotateX(180deg);
+}
+
+@media(max-width: 768px){
+.dropdown {
+    margin-left: 25%;
+}
+}

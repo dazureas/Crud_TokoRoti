@@ -1,0 +1,128 @@
+@import '../modules/variables';
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: visible; /* Ubah overflow menjadi auto atau visible */
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.banner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+}
+
+.overlay {
+    position: absolute;
+    text-align: center;
+    font-size: 64px;
+    top: 70%;
+    background-color: rgba(253, 227, 160, 0.2);
+    left: 50%;
+    font-family: $variasi;
+    transform: translate(-50%, -50%);
+    padding: 20px;
+    color: white;
+    border-radius: 20px;
+    
+    span {
+        color: $brownjb;
+    }
+}
+// Section CTA
+.cta {
+    margin: 1.5em 0;
+    text-align: center;
+    font-family: 'DM Serif Text', serif;
+    font-size: 2em;
+    
+    .cta-button {
+        color: $brownjb;
+        cursor: pointer;
+        &:hover {
+            color: $mustardjb;
+        }
+    }
+}
+// akhir CTA
+// gallery produk
+.gallery-produk {
+    text-align: center;
+    font-family: 'DM Serif Text', serif;
+    font-size: 2em;
+}
+// akhir gallery produk
+
+// Section Tentang kami
+#tentang-kami {
+    margin-top: 20px;
+}
+// akhir Tentang Kami
+
+h1 {
+    color: #333;
+}
+
+// section display products
+.display {
+    background-color: $mustardjb;
+    padding: 2em 0;
+    h2 {
+        font-size: 2em;
+        font-family: $variasi;
+    }
+}
+
+// auto scroll
+#scrollButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    color: $brownjb;
+    background-color: $mustardjb;
+}
+
+#whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px;
+    font-size: 24px;
+    cursor: pointer;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    background-color: #4aeb67;
+}
+
+@media(max-width: 768px){
+    #tentang-kami {
+        .gambar-jabek {
+            width: 380px;
+            margin-left: 12%;
+        }
+
+        .konten-tentang-kami {
+            h3 {
+                text-align: center;
+                margin: 10px 0;
+            }
+            p {
+                margin: 0 20px;
+            }
+        }
+    }
+}

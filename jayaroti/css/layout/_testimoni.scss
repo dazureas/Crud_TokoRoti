@@ -1,0 +1,33 @@
+#testimoni {
+    text-align: center;
+    margin-top: 50px;
+    height: 450px;
+    background-color: $mustardjb;
+    
+    h1 {
+        font-family: $variasi;
+        font-size: 2em;
+        padding: 10px 0;
+    }
+}
+
+.swiper {
+  width: 600px;
+  height: 310px;
+}
+
+.checked {
+    color: orange;
+}
+
+// responsive
+@media(max-width: 768px){
+#testimoni {
+    height: 450px;
+}
+
+.swiper {
+  width: 400px;
+  height: 380px;
+}
+}

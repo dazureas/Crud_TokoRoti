@@ -1,0 +1,12 @@
+footer {
+    padding: 50px 0; 
+    margin-top: 100px;
+    background-color: $brownjb;
+    color: #611319;
+}
+
+@include sm {
+    footer {
+        text-align: center;
+    }
+}

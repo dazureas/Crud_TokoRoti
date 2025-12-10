@@ -1,0 +1,88 @@
+@import '../modules/variables';
+
+.header {
+    background-color: $brownjb;
+    z-index: 999;
+    width: 100%;
+    // style nav
+    .nav {
+        // style nav brand here
+        &-brand {
+            margin: 5px;
+        }
+        // style nav menu
+        &-menu {
+            margin: 30px 0;
+            &-item {
+                padding: 0 10px;
+                a {
+                    color: $mustardjb;
+                    &:hover {
+                        color: black;
+                    }
+                }
+            }
+        }
+
+        // style hamburger icon
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            margin: 50px;
+
+            .bar {
+                display: block;
+                border-radius: 5px;
+                transition: all 0.5s ease in-out;
+                width: 25px;
+                height: 3px;
+                background-color: $mustardjb;
+                margin: 5px auto;
+            }
+        }
+        // responsive
+        @media(max-width: 768px){
+            &-brand {
+                margin: 25px 10px;
+            }
+            &-menu {
+                z-index: 999;
+                position: fixed; 
+                right: -100%;
+                top: 60px;
+                flex-direction: column;
+                width: 100%;
+                background-color: $brownjb;
+                text-align: center;
+                transition: 0.5s;
+                
+                &.active {
+                    right: 0;
+                }
+
+                &-item {
+                    margin: 16px 0;
+                    a {
+                        color: $mustardjb;
+                    }
+                }
+            }
+
+            .hamburger {
+                display: block;
+                &.active .bar:nth-child(2) {
+                    transition: 0.5s;
+                    opacity: 0;
+                }
+                &.active .bar:nth-child(1) {
+                    transform: translateY(8px) rotate(45deg);
+                    transition: 0.5s;
+                }
+                &.active .bar:nth-child(3) {
+                    transform: translateY(-8px) rotate(-45deg);
+                    transition: 0.5s;
+                }
+            }
+        }
+    }
+}
